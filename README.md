@@ -38,18 +38,18 @@ source venv/bin/activate
 > **Observação sobre o `requirements.txt`:** O arquivo original do repositório traz pacotes obsoletos (`cryptography==2.1.4`, `pycrypto==2.6.1` e `pkg-resources==0.0.0`) que falham na compilação em sistemas Linux atuais. Antes de rodar a instalação, substitua o conteúdo do `requirements.txt` pelas dependências compatíveis abaixo:
 >
 > ```text
-Django==2.2.28
-djangorestframework==3.9.4
-django-cors-headers==2.5.3
-django-filter==1.1.0
-django-webpack-loader==0.5.0
-djangorestframework-jwt==1.11.0
-PyJWT==1.7.1
-python-jose[cryptography]==3.3.0
-cryptography==36.0.2
-pytz
-six
-future
+> Django==2.2.28
+> djangorestframework==3.9.4
+> django-cors-headers==2.5.3
+> django-filter==1.1.0
+> django-webpack-loader==0.5.0
+> djangorestframework-jwt==1.11.0
+> PyJWT==1.7.1
+> python-jose[cryptography]==3.3.0
+> cryptography==36.0.2
+> pytz
+> six
+> future
 > ```
 
 Com o arquivo ajustado, instale as dependências e inicie o servidor:
